@@ -1,0 +1,62 @@
+/* Write your CSS here */
+.bg-container {
+  background-color: #07080c;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  width: 70vw;
+  height: 50vh;
+}
+
+.main-heading {
+  font-family: 'Roboto';
+  font-size: 35px;
+  color: #ffffff;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: #ffffff;
+  font-weight: 500;
+  padding: 5px;
+}
+
+.description {
+  font-family: 'Roboto';
+  font-size: 26px;
+  font-weight: 400;
+  color: #cbd5e1;
+}
+
+.accelerate-button {
+  background-color: #0b69ff;
+  font-family: 'Roboto';
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  margin-right:20px;
+}
+
+.brake-button {
+  font-family: 'Roboto';
+  color: #94a3b8;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  margin-left:20px;
+  padding: 13px;
+}
